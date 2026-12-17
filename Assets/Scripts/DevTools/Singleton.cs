@@ -1,10 +1,10 @@
 // Alteration of: https://csharpindepth.com/articles/Singleton
-public sealed class Singleton<T> where T : class, new()
+public class Singleton<T> where T : class, new()
 {
-    private static T instance = null;
-    private static readonly object padlock = new();
+    private T instance = null;
+    private readonly object padlock = new();
 
-    public static T Instance
+    public T Instance
     {
         get
         {
