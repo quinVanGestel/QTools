@@ -10,8 +10,7 @@ public class Singleton<T> where T : class, new()
         {
             lock (padlock)
             {
-                instance ??= new();
-                return instance;
+                return instance ??= new();
             }
         }
     }
